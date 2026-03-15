@@ -1,0 +1,142 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.page-header h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.stat-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+}
+
+.stat-icon .text-blue { color: var(--color-accent); }
+.stat-icon .text-green { color: var(--status-success); }
+.stat-icon .text-purple { color: #a855f7; }
+.stat-icon .text-orange { color: var(--status-warning); }
+
+.stat-trend {
+  font-size: 13px;
+  font-weight: 500;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.trend-up {
+  color: var(--status-success);
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.trend-down {
+  color: var(--status-danger);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.stat-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-title {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.chart-section {
+  padding: 24px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-section h3, .alerts-section h3 {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+.chart-placeholder {
+  flex: 1;
+  border: 1px dashed var(--border-color);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.01);
+}
+
+.alerts-section {
+  padding: 24px;
+}
+
+.alert-card.warning {
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(245, 158, 11, 0.05); /* very faint orange */
+  border: 1px solid rgba(245, 158, 11, 0.2);
+  display: flex;
+  gap: 16px;
+  flex-direction: column;
+}
+
+.alert-card .alert-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--status-warning);
+}
+
+.alert-info h4 {
+  color: var(--status-warning);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.alert-count {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.text-sm {
+  font-size: 12px;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-content {
+    grid-template-columns: 1fr;
+  }
+}
